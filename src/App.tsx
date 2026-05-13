@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect } from 'react'
 
 function App() {
   const [timeLeft, setTimeLeft] = useState(25 * 60)
