@@ -2,6 +2,8 @@
 
 A sleek, minimalist Pomodoro timer built in 30 minutes as part of a daily frontend challenge.
 
+![focus-flow screenshot](docs/screenshot.png)
+
 ## ✨ Features
 - **Modern UI:** Clean, dark-mode aesthetic with backdrop blurs and smooth transitions.
 - **Precision Timer:** Accurate 25-minute countdown with start, pause, and reset functionality.
@@ -27,3 +29,7 @@ This project was built from scratch—including scaffolding, logic, styling, and
 
 ---
 Built with ❤️ by [hitesh-bhayani](https://github.com/hitesh-bhayani)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
